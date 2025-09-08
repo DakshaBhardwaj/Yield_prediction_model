@@ -2,7 +2,7 @@
 
 A machine learning model that predicts agricultural crop yields based on historical data, rainfall patterns, and various agricultural parameters. The model uses Random Forest regression and includes a Flask API for making predictions.
 
-## 📊 Project Overview
+## Project Overview
 
 This project combines FAO (Food and Agriculture Organization) agricultural data with rainfall data to create a predictive model for crop yields. The model considers factors such as:
 
@@ -12,7 +12,7 @@ This project combines FAO (Food and Agriculture Organization) agricultural data 
 - **Rainfall data** for key months (June, July, August, September)
 - **Crop type** (encoded)
 
-## 🚀 Features
+## Features
 
 - **High Accuracy**: R² score of 0.99 and MAE of 319.69
 - **Multiple Crop Support**: Works with various crop types from the FAO dataset
@@ -20,7 +20,7 @@ This project combines FAO (Food and Agriculture Organization) agricultural data 
 - **REST API**: Easy-to-use Flask API for making predictions
 - **Model Persistence**: Trained models are saved and can be loaded for inference
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 Yield _predict_model/
@@ -35,7 +35,7 @@ Yield _predict_model/
 └── *.png                              # Visualization plots
 ```
 
-## 🛠️ Installation & Setup
+## Installation & Setup
 
 ### Prerequisites
 - Python 3.7+
@@ -64,7 +64,7 @@ Yield _predict_model/
    pip install pandas numpy scikit-learn flask joblib matplotlib seaborn requests
    ```
 
-## 🎯 Usage
+## Usage
 
 ### Training the Model
 
@@ -123,14 +123,14 @@ The model supports all crop types from the FAO dataset, including:
 - Fruits and Vegetables
 - And many more...
 
-## 📈 Model Performance
+## Model Performance
 
 - **R² Score**: 0.99 (99% variance explained)
 - **Mean Absolute Error**: 319.69 kg/ha
 - **Algorithm**: Random Forest Regressor
 - **Cross-validation**: 3-fold CV used for hyperparameter tuning
 
-## 🔧 Model Features
+## Model Features
 
 ### Input Features
 1. **Area harvested** - Total area under cultivation (hectares)
@@ -146,7 +146,7 @@ The model supports all crop types from the FAO dataset, including:
 - **FAO Dataset**: Contains agricultural production data for India from 1961-2025
 - **Rainfall Dataset**: Contains monthly rainfall data for different states
 
-## 📊 Visualizations
+## Visualizations
 
 The project includes several visualization plots:
 - `actual_vs_predicted.png` - Actual vs Predicted yield comparison
@@ -154,21 +154,21 @@ The project includes several visualization plots:
 - `feature_importance.png` - Feature importance analysis
 - `residuals_plot.png` - Residual analysis
 
-## 🔍 Data Preprocessing
+## Data Preprocessing
 
 1. **Data Merging**: FAO data is merged with rainfall data on year
 2. **Missing Value Handling**: IterativeImputer used for numeric columns
 3. **Categorical Encoding**: LabelEncoder for crop types
 4. **Feature Selection**: 8 key features selected for training
 
-## 🚨 Error Handling
+## Error Handling
 
 The API includes comprehensive error handling:
 - Invalid crop types return appropriate error messages
 - Missing model files are detected and reported
 - Input validation ensures data integrity
 
-## 🤝 Contributing
+## Contributing
 
 1. Fork the repository
 2. Create a feature branch
@@ -176,11 +176,5 @@ The API includes comprehensive error handling:
 4. Test thoroughly
 5. Submit a pull request
 
-
-## 📞 Support
-
-For questions or issues, please open an issue in the repository or contact the maintainer.
-
----
 
 **Note**: This model is trained on Indian agricultural data and may not be directly applicable to other regions without retraining.
